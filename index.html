@@ -80,6 +80,7 @@
             <span class="hero__meter-line"><i></i></span>
             <span class="hero__meter-b">Po leštění</span>
           </p>
+          <p class="hero__wet"><span><span class="hero__wet-a">Keramická ochrana — </span>voda se sbalí do kapek a steče</span></p>
         </div>
       </div>
     </div>
@@ -123,7 +124,7 @@
         <a class="more" href="https://detailingstar.ekoclean.cz/category/blog/" target="_blank" rel="noopener">Všechny realizace na původním webu<span class="vh"> (otevře se v novém okně)</span>
           <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
       </div>
-      <ul class="work__rail" tabindex="0" aria-label="Fotografie realizací — vodorovně posuvný seznam" data-reveal>
+      <ul class="work__rail" tabindex="0" aria-label="Fotografie realizací — vodorovně posuvný seznam" data-depth>
         <li class="shot">
           <img src="./assets/img/challenger-600.webp" srcset="./assets/img/challenger-360.webp 360w, ./assets/img/challenger-600.webp 600w, ./assets/img/challenger-900.webp 900w" sizes="(min-width: 900px) 300px, 62vw" width="900" height="1200" loading="lazy" decoding="async" alt="Šedý Dodge Challenger pod šestiúhelníkovým LED stropem studia">
           <p class="shot__cap">Dodge Challenger</p>
@@ -215,10 +216,12 @@
       </div>
 
       <figure class="wide" data-reveal>
-        <img src="./assets/img/lak-superb-1000.webp"
+        <div class="wide__frame" data-drift>
+          <img src="./assets/img/lak-superb-1000.webp"
              srcset="./assets/img/lak-superb-640.webp 640w, ./assets/img/lak-superb-1000.webp 1000w, ./assets/img/lak-superb-1536.webp 1536w"
              sizes="(min-width: 1360px) 1240px, 100vw" width="1536" height="1147" loading="lazy" decoding="async"
              alt="Černý vůz ve studiu — v kapotě a čelním skle se ostře zrcadlí šestiúhelníkový LED strop">
+        </div>
         <figcaption>Strop studia v černém laku. Skutečná fotografie ze studia na Karlovarské.</figcaption>
       </figure>
 
@@ -250,6 +253,20 @@
           </ul>
           <p class="small">Ochranné vosky od 490&nbsp;Kč (výdrž 1 měsíc) do 3&nbsp;490&nbsp;Kč (12 měsíců).</p>
         </article>
+      </div>
+
+      <div class="sample" data-sample>
+        <div class="sample__stage">
+          <div class="sample__plate" role="img" aria-label="Ilustrace: kapky vody na černém laku s keramickou ochranou, v laku se zrcadlí LED strop studia">
+            <canvas class="sample__canvas" aria-hidden="true"></canvas>
+          </div>
+        </div>
+        <div class="sample__text" data-reveal>
+          <p class="label">Hydrofobní efekt</p>
+          <h3 class="h3 h3--lg">Voda se sbalí do kapek a steče.</h3>
+          <p>Keramická ochrana dělá povrch laku hydrofobním a odpuzuje vodu. K tomu přidává lesk, hloubku laku a ochranu proti UV záření, vnějším vlivům a soli.</p>
+          <p class="small">Ilustrace efektu na vzorku laku — posouváním stránky vzorek natočíte.</p>
+        </div>
       </div>
 
       <article class="ppf" data-reveal>
