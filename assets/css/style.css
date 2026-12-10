@@ -177,7 +177,7 @@ p{margin:0 0 1em}
 .prog__more:hover{color:var(--gold)}
 .prog__foot{display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between;margin-top:40px}
 .prog__foot p{margin:0;color:var(--mute);font-size:.62rem;max-width:60em;line-height:1.8}
-.prog__foot a{color:var(--gold)}
+.prog__foot p a{color:var(--gold)}
 @media (max-width:900px){
   .prog__row{grid-template-columns:2.4em 1fr auto;grid-template-areas:"i n p" "i d d" "i t m";row-gap:6px;column-gap:12px}
   .prog__idx{grid-area:i}.prog__name{grid-area:n}.prog__desc{grid-area:d}.prog__time{grid-area:t}.prog__price{grid-area:p}.prog__more{grid-area:m;padding:8px 0}
