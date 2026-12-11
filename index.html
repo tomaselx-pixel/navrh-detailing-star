@@ -33,7 +33,7 @@
 <header class="head" id="head">
   <div class="head__in">
     <a class="brand" href="#top" aria-label="Detailing Star — na začátek stránky">
-      <span class="brand__name">Detailing Star</span>
+      <img class="brand__logo" src="./assets/logo.svg" alt="Detailing Star" width="640" height="642">
     </a>
     <button class="head__toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Hlavní navigace">
@@ -55,10 +55,10 @@
   <section class="hero" id="top" aria-labelledby="hero-title">
     <div class="hero__pin">
       <canvas class="hero__canvas" aria-hidden="true"></canvas>
+      <span class="hero__still" aria-hidden="true"></span>
       <div class="hero__in wrap">
         <div class="hero__stage">
           <div class="hero__logo">
-            <span class="hero__still" aria-hidden="true"></span>
             <img src="./assets/logo.svg" alt="Logo Detailing Star" width="640" height="642" fetchpriority="high">
           </div>
         </div>
@@ -74,13 +74,12 @@
           </div>
         </div>
         <div class="hero__slot" aria-hidden="true">
-          <p class="hero__hint">Posuňte dolů — lak se vyleští</p>
-          <p class="hero__meter">
-            <span class="hero__meter-a">Před leštěním</span>
-            <span class="hero__meter-line"><i></i></span>
-            <span class="hero__meter-b">Po leštění</span>
-          </p>
-          <p class="hero__wet"><span><span class="hero__wet-a">Keramická ochrana — </span>voda se sbalí do kapek a steče</span></p>
+          <p class="hero__hint">Posuňte dolů — uvidíte celou práci</p>
+          <ol class="hero__steps">
+            <li class="hero__step" data-step="1"><b>01</b> Leštění</li>
+            <li class="hero__step" data-step="2"><b>02</b> Keramika</li>
+            <li class="hero__step" data-step="3"><b>03</b> Test vodou</li>
+          </ol>
         </div>
       </div>
     </div>
